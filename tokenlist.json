@@ -1,0 +1,27 @@
+
+{
+  "name": "Dirham World Halal Token List",
+  "timestamp": "2026-12-15T00:00:00+00:00",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "logoURI": "https://raw.githubusercontent.com/Dirhamworldhalal-DWH/Dirhamworldhalal-DWH-/main/logo.png",
+  "keywords": [
+    "dirham",
+    "halal",
+    "DWH",
+    "BNB Smart Chain"
+  ],
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0x559e10189ECE533Bf0C289961eEff1Bb41755cb3",
+      "name": "Dirham World Halal",
+      "symbol": "DWH",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/Dirhamworldhalal-DWH/Dirhamworldhalal-DWH-/main/logo.png"
+    }
+  ]
+}
